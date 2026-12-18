@@ -1,107 +1,87 @@
-<h1 align="center">Hi there! I'm José Eduardo Ramos 👋</h1>
+<h1 align="center">Hi, I'm José Eduardo Ramos 👋</h1>
 
 <h3 align="center">
-  Computer Science Engineer · Odoo Developer · Python Backend Developer
+  Computer Science Engineer · Full Stack Developer<br />
+  TypeScript & Next.js · Python & FastAPI · Odoo ERP
 </h3>
 
 <p align="center">
-  <a href="mailto:17jeramos@gmail.com">
-    <img src="https://img.shields.io/badge/Email-17jeramos%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white&labelColor=gray" />
-  </a>
-  <a href="https://github.com/jeramos28">
-    <img src="https://img.shields.io/badge/GitHub-jeramos28-gray?style=flat&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/17jeramos">
-    <img src="https://img.shields.io/badge/LinkedIn-José%20Eduardo%20Ramos-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=gray" />
-  </a>
+  📍 Mexico City, Mexico (UTC−6) · Working with NicRouss Digital · <strong>Open to remote roles</strong>
 </p>
 
----
+<p align="center">
+  <a href="mailto:17jeramos@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=flat&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/17jeramos"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-17jeramos-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+</p>
 
-## 🚀 About Me
+I build the software businesses run on: CRMs, ERPs, accounting and payments. I have **6+ years of experience**, starting with Odoo and Python. Today I also design and ship full products with Next.js, FastAPI and PostgreSQL.
 
-I am a **Computer Science Engineer** specialized in **Odoo ERP development**, **Python backend engineering**, and **business process automation**.
+I hold a degree in Computer Science Engineering and I am currently pursuing a master's degree.
 
-I have over **6 years of experience** building, customizing, and maintaining ERP and web solutions. My work focuses on developing custom Odoo modules, adapting existing modules, integrating REST APIs, optimizing PostgreSQL queries, improving ERP workflows, and supporting migrations from **Odoo 15+** to newer versions.
+## 🚀 Selected work
 
-I also have full stack experience with **Python, FastAPI, Angular, TypeScript, JavaScript, SQL/NoSQL databases**, and modern development workflows.
+Most of my work lives in private repositories, so here is what it does instead of a link.
 
-- 🐍 Strong experience in **Python backend development**
-- 🟣 Specialized in **Odoo ERP customization and migrations**
-- ⚙️ Experienced with **REST APIs, integrations and business workflows**
-- 🗄️ Skilled in **PostgreSQL, MySQL, MongoDB and SQLite**
-- 🌐 Full stack background with **Angular and FastAPI**
-- 🤖 Interested in **AI-assisted development, automation and software architecture**
-- 🚀 Focused on **clean, scalable and maintainable software solutions**
+### CRM for a commercial trucking insurance agency
+**Lead developer** · Nov 2026 – present<br />
+Prospects, fleets, quotes, policies and collections
 
----
+- Atomic, idempotent database operation that turns a won quote into a policy
+- Team-based data visibility enforced in PostgreSQL with Row Level Security
+- Microsoft sign-in, mandatory two-factor authentication and encrypted sensitive data
+- Payment receipts stored in OneDrive and SharePoint
 
-## 🛠️ Tech Stack & Tools
+`Next.js` `React` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS` `Vitest` `Playwright`
 
-### Backend & ERP
+### Insurance operations platform
+**Core contributor on a team** · May 2026 – present<br />
+Accounting, underwriting, calls and documents
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat&logo=odoo&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+- Accounting ledgers, sales reports and underwriting guidelines
+- Document finder over Google Drive, with resumable uploads and sync from Dropbox
+- Collection messages to clients over WhatsApp, SMS and email
+- Safeguards that keep card numbers and SSNs out of the CRM when documents are read automatically
+- Row Level Security performance work and verified user access for an MCP server
 
-### Frontend
+`Next.js` `React` `TypeScript` `Supabase` `Python` `FastAPI` `MCP` `Gemini` `Twilio` `Whisper` `Docker`
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![XML](https://img.shields.io/badge/XML-FF6600?style=flat&logo=xml&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+### Marketplace for home services
+**Developer on a small team** · Dec 2026 – present · pre-launch<br />
+Requests, orders, recurring visits and contractor payouts
 
-### Databases
+- Weekly contractor settlements, closed only after their transfers are reconciled
+- Safe retries for failed transfers, and dispute handling
+- Use cases, process maps and data models for the whole product
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+`Next.js` `React` `TypeScript` `Supabase` `PostgreSQL` `Stripe Connect`
 
-### DevOps & Workflow
+## 🟣 Odoo ERP
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitFlow](https://img.shields.io/badge/GitFlow-gray?style=flat&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Odoo.sh](https://img.shields.io/badge/Odoo.sh-714B67?style=flat&logo=odoo&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI/CD-gray?style=flat&logo=githubactions&logoColor=white)
+Custom modules, localization and version upgrades from **Odoo 14 to 19**, for companies in Latin America.
 
-### Project Management & AI Tools
+- **Version upgrades:** Uruguayan localization modules to Odoo 17, and custom modules to Odoo 16 and 18
+- **Electronic invoicing:** invoices, credit notes and delivery notes for the Uruguayan tax authority (DGI)
+- **Accounting and costing:** import costs, inventory valuation, checks, multi-currency and analytic accounting
+- **Reporting:** customer statements, credit risk and Excel exports
+- **eCommerce:** product reviews and WhatsApp contact for Odoo 19 stores
+- **AI tooling:** my own Claude Code plugin with Odoo 19 knowledge for building and reviewing modules
 
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat&logo=confluence&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat&logo=bitbucket&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat&logo=trello&logoColor=white)
-![Redmine](https://img.shields.io/badge/Redmine-B32024?style=flat&logo=redmine&logoColor=white)
-![AI Assisted Development](https://img.shields.io/badge/AI_Assisted_Development-gray?style=flat&logo=openai&logoColor=white)
+Apps I work with: Sales, CRM, Inventory, Purchase, Accounting, Website, eCommerce, Point of Sale, Manufacturing, Project and HR.
 
----
+`Odoo 14–19` `Python` `PostgreSQL` `XML` `QWeb` `JavaScript` `Odoo.sh`
 
-## 💼 Professional Focus
+## 🛠️ Tech stack
 
-```txt
-Odoo ERP Development
-├── Custom modules and third-party module customization
-├── Views, reports, workflows and business logic
-├── Odoo.sh deployments and version migrations
-├── Sales, CRM and Invoicing
-├── Inventory, Purchase and Accounting
-├── Website, eCommerce and Point of Sale
-├── Manufacturing and Project Management
-└── Human Resources, Marketing and Productivity modules
+| Area | Tools |
+|---|---|
+| **Frontend** | Next.js, React, TypeScript, Angular, Tailwind CSS, shadcn/ui, TanStack Query |
+| **Backend** | Python, FastAPI, SQLAlchemy, Alembic, Node.js, Odoo |
+| **Data** | PostgreSQL, PL/pgSQL, Row Level Security, Supabase, MySQL, MongoDB |
+| **Integrations** | Stripe Connect, Twilio, Microsoft 365, Google Drive, Dropbox, Resend, Zoom, Gemini, MCP |
+| **Quality & delivery** | Vitest, Playwright, pytest, pgTAP, Docker, GitHub Actions, Vercel |
 
-Python Backend Development
-├── REST API design and integration
-├── FastAPI services
-├── Backend refactoring
-├── Technical debt reduction
-└── Secure and maintainable backend solutions
+## 🧭 How I work
 
-Databases & Optimization
-├── PostgreSQL query optimization
-├── SQL data modeling
-├── MySQL
-├── MongoDB
-└── SQLite
+- I learn the business process first, then model it
+- Critical rules live in the database, not only in the interface
+- AI speeds up my work; design decisions and review stay with me
